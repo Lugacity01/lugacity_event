@@ -21,14 +21,14 @@ export function TeamAndRegistration() {
   const team = [
     {
       name: "Adesina Yinka Abeeb",
-      role: "Project Lead / Frontend Developer",
+      role: "Host / Frontend Developer",
       image: "/adesina_yinka_abeeb.png",
       linkedin: "https://linkedin.com/in/adesina-yinka-abeeb",
       twitter: "https://x.com/yinka_abeeb"
     },
     {
       name: "Ridwan Tijani",
-      role: "Co-Host / Student Coordinator",
+      role: "Co-Host / Project Lead",
       image: "/ridwan_tijani.jpg",
       linkedin: "#",
       twitter: "#"
@@ -36,13 +36,13 @@ export function TeamAndRegistration() {
     {
       name: "Modinat Oluwaseun",
       role: "Community Engagement Lead",
-      image: "/modinat_oluwaseun_avatar.png",
+      image: "/Abdulkareem_Modinat_Oluwaseun.jpeg",
       linkedin: "#",
       twitter: "#"
     },
     {
       name: "Kehinde Abidoye",
-      role: "Tech Community Liaison",
+      role: "Student Coordinator",
       image: "/abidoye_kehinde.jpeg",
       linkedin: "#",
       twitter: "#"
